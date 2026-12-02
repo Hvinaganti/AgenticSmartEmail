@@ -1,0 +1,14 @@
+Flask
+python-dotenv
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+langchain<0.4
+langchain-core<0.4
+langchain-community<0.4
+langchain-openai<0.4
+openai
+faiss-cpu
+pymupdf
+python-docx

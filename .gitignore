@@ -1,0 +1,19 @@
+# Secrets
+.env
+credentials.json
+token.json
+token.pickle
+
+# Runtime data
+attachments/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
