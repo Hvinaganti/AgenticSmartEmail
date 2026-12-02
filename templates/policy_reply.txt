@@ -1,0 +1,10 @@
+Dear {original_sender},
+
+Thank you for your question. Here is what we found in our policy documents:
+
+{reply_body}
+
+Please let us know if you need any further clarification.
+
+Best regards,
+{original_recipient}

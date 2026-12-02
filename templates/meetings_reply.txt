@@ -1,0 +1,10 @@
+Dear {original_sender},
+
+Thank you for your email. Here is an update on your meeting request:
+
+{reply_body}
+
+If anything needs to be changed, just reply to this email.
+
+Best regards,
+{original_recipient}

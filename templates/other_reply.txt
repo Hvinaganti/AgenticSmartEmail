@@ -1,0 +1,7 @@
+Dear {original_sender},
+
+Thank you for reaching out. We weren't able to automatically process your request.
+Could you share a few more details so we can help you better?
+
+Best regards,
+{original_recipient}
